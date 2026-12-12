@@ -45,7 +45,8 @@
 
 
 ## News
-- [14/05/2026] Our related work **Query2Uncertainty** has been accpeted to CVPR 2026 and is available [here](https://tillbeemelmanns.github.io/query2uncertainty/)
+- [12/12/2026] **Query2Uncertainty** (CVPR 2026): first code and checkpoints are released on [Github](https://github.com/TillBeemelmanns/query2uncertainty). It brings feature density based uncertainty to 3D object detection
+- [05/14/2026] Our related work **Query2Uncertainty** has been accepted to CVPR 2026 and is available [here](https://tillbeemelmanns.github.io/query2uncertainty/)
 - [09/02/2025] OCCUQ paper is available on [IEEE Xplore](https://ieeexplore.ieee.org/document/11128049)
 - [07/14/2025] [Poster](assets/ICRA_2025_Poster_Portrait.pdf) is uploaded
 - [03/13/2025] OCCUQ paper is published on [arXiv](https://arxiv.org/abs/2503.10605)
